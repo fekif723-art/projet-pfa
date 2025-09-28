@@ -1,0 +1,261 @@
+/* Departments.css */
+.departments-page {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.departments-page h2 {
+  color: #333;
+  margin-bottom: 24px;
+  font-size: 28px;
+}
+
+.create-department-form {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 32px;
+  border: 1px solid #e9ecef;
+}
+
+.create-department-form h3 {
+  margin: 0 0 16px 0;
+  color: #495057;
+  font-size: 20px;
+}
+
+.create-department-form input,
+.create-department-form select {
+  padding: 10px 12px;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  font-size: 14px;
+  margin-right: 12px;
+  min-width: 200px;
+}
+
+.create-department-form input:focus,
+.create-department-form select:focus {
+  outline: none;
+  border-color: #2d6cdf;
+  box-shadow: 0 0 0 2px rgba(45, 108, 223, 0.2);
+}
+
+.create-department-form button[type="submit"] {
+  background: #2d6cdf;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+.create-department-form button[type="submit"]:hover:not(:disabled) {
+  background: #1a5bbf;
+}
+
+.create-department-form button[type="submit"]:disabled {
+  background: #6c757d;
+  cursor: not-allowed;
+}
+
+.departments-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.departments-table thead {
+  background: #2d6cdf;
+  color: white;
+}
+
+.departments-table th {
+  padding: 16px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.departments-table td {
+  padding: 16px;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.departments-table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+.departments-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.edit-department-form {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding: 16px;
+  background: #fff3cd;
+  border-radius: 4px;
+  margin: 8px 0;
+}
+
+.edit-department-form input,
+.edit-department-form select {
+  padding: 8px 12px;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  font-size: 14px;
+  min-width: 150px;
+}
+
+.edit-department-form input:focus,
+.edit-department-form select:focus {
+  outline: none;
+  border-color: #2d6cdf;
+}
+
+.edit-department-form button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+.edit-department-form button[type="submit"] {
+  background: #28a745;
+  color: white;
+}
+
+.edit-department-form button[type="submit"]:hover:not(:disabled) {
+  background: #218838;
+}
+
+.edit-department-form button[type="button"] {
+  background: #6c757d;
+  color: white;
+}
+
+.edit-department-form button[type="button"]:hover {
+  background: #545b62;
+}
+
+.edit-department-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.departments-table button {
+  padding: 6px 12px;
+  margin-right: 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: background-color 0.2s ease;
+}
+
+.departments-table button:first-of-type {
+  background: #17a2b8;
+  color: white;
+}
+
+.departments-table button:nth-of-type(2) {
+  background: #ffc107;
+  color: #212529;
+}
+
+.departments-table button:last-of-type {
+  background: #dc3545;
+  color: white;
+}
+
+.departments-table button:hover {
+  opacity: 0.9;
+}
+
+.departments-table button:active {
+  transform: translateY(1px);
+}
+
+.error {
+  color: #dc3545;
+  background: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-radius: 4px;
+  padding: 8px 12px;
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.loading {
+  color: #6c757d;
+  font-style: italic;
+  padding: 16px;
+  text-align: center;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .departments-page {
+    padding: 16px;
+  }
+
+  .create-department-form {
+    padding: 16px;
+  }
+
+  .create-department-form input,
+  .create-department-form select {
+    display: block;
+    width: 100%;
+    margin: 0 0 12px 0;
+  }
+
+  .create-department-form button[type="submit"] {
+    width: 100%;
+  }
+
+  .departments-table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  .edit-department-form {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .edit-department-form input,
+  .edit-department-form select {
+    width: 100%;
+    min-width: auto;
+  }
+
+  .departments-table button {
+    display: block;
+    width: 100%;
+    margin: 4px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .departments-table th,
+  .departments-table td {
+    padding: 12px 8px;
+    font-size: 14px;
+  }
+
+  .create-department-form h3 {
+    font-size: 18px;
+  }
+}

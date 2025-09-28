@@ -1,0 +1,189 @@
+/* Dashboard.css */
+.dashboard-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dashboard-stats {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px #eee;
+  padding: 24px 32px;
+  min-width: 180px;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.stat-value {
+  font-size: 32px;
+  font-weight: 700;
+  color: #2d6cdf;
+}
+
+.stat-label {
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 8px;
+  color: #666;
+}
+
+.departments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.department-card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  border-left: 4px solid #2d6cdf;
+}
+
+.department-card h3 {
+  margin: 0 0 16px 0;
+  color: #333;
+  font-size: 20px;
+}
+
+.department-card button {
+  background: #2d6cdf;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+.department-card button:hover {
+  background: #1a5bbf;
+}
+
+.managers-list {
+  margin-top: 16px;
+  padding-left: 16px;
+  border-left: 2px solid #e0e0e0;
+}
+
+.managers-list h4 {
+  margin: 16px 0 8px 0;
+  color: #555;
+  font-size: 18px;
+}
+
+.manager-card {
+  background: #f8f9fa;
+  border-radius: 6px;
+  padding: 16px;
+  margin: 8px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.manager-card span {
+  font-weight: 500;
+  color: #444;
+}
+
+.manager-card button {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: background-color 0.2s ease;
+}
+
+.manager-card button:hover {
+  background: #218838;
+}
+
+.employees-list {
+  margin-top: 12px;
+  padding-left: 16px;
+  border-left: 2px solid #f0f0f0;
+}
+
+.employees-list h5 {
+  margin: 12px 0 8px 0;
+  color: #666;
+  font-size: 16px;
+}
+
+.employee-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  padding: 12px;
+  margin: 4px 0;
+}
+
+.employee-card span {
+  color: #333;
+}
+
+.error {
+  color: #dc3545;
+  background: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-radius: 4px;
+  padding: 8px 12px;
+  margin: 8px 0;
+}
+
+.loading {
+  color: #666;
+  font-style: italic;
+  padding: 8px 0;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .dashboard-stats {
+    gap: 16px;
+  }
+
+  .stat-card {
+    min-width: 140px;
+    padding: 16px 20px;
+  }
+
+  .stat-value {
+    font-size: 28px;
+  }
+
+  .stat-label {
+    font-size: 14px;
+  }
+
+  .department-card {
+    padding: 16px;
+  }
+
+  .manager-card {
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+  }
+}
+/* End of Dashboard.css */
